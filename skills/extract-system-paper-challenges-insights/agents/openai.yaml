@@ -1,0 +1,4 @@
+interface:
+  display_name: "System Paper Challenge-Insight Extractor"
+  short_description: "Extract challenge-insight pairs from systems PDFs"
+  default_prompt: "Use $extract-system-paper-challenges-insights to extract challenge-insight pairs from this systems paper PDF."
