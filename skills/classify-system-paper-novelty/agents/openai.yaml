@@ -1,0 +1,4 @@
+interface:
+  display_name: "System Paper Novelty Classifier"
+  short_description: "Classify systems papers by novelty level"
+  default_prompt: "Use $classify-system-paper-novelty to analyze this systems PDF and assign a novelty level with evidence."
